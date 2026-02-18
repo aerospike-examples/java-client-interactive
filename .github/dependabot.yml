@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /src/main/resources/static/aerospike-perf-monitor-jquery
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /src/main/resources/static/aerospike-perf-monitor-ui
+    schedule:
+      interval: daily
+
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: daily
